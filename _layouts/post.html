@@ -45,8 +45,8 @@ layout: default
     {{ content }}
   </div>
 
-  {%- if site.disqus.shortname -%}
-  {%- include disqus.html -%}
+  {%- if site.giscus.category_id -%}
+  {%- include giscus.html -%}
   {%- endif -%}
 
   <a class="u-url" href="{{ page.url | relative_url }}" hidden></a>

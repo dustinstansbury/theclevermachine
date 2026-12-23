@@ -41,9 +41,11 @@ plugins:
 
 show_excerpts: true
 
-disqus:
-  # NOTE: assing `shortname` to `disqus_shortname` variable in disqus.html
-  shortname: the-clever-machine
+giscus:
+  repo: dustinstansbury/theclevermachine
+  repo_id: MDEwOlJlcG9zaXRvcnkyNzU2NjYzMTg=
+  category: Announcements
+  category_id: # paste from https://giscus.app; comments stay hidden until set
 
 # Markdown settings
 kramdown:

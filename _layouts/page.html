@@ -14,6 +14,6 @@ include_in_header: false
 
 </article>
 
-{%- if site.disqus.shortname -%}
-    {%- include disqus.html -%}
+{%- if site.giscus.category_id -%}
+    {%- include giscus.html -%}
 {%- endif -%}
